@@ -1,0 +1,11 @@
+Name: Jeremiah Bwala
+
+Matric Number: 22CG031843
+
+Machine Learning Algorithm Used: Random Forest Classifier
+
+Model persistence method used (e.g., Joblib or Pickle): Pickle
+
+Live URL of the hosted application: https://titanic-survival-prediction-system-ozlj.onrender.com/
+
+GitHub repository link:https://github.com/Anonymousexit/Titanic_survival_prediction-system
